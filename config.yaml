@@ -1,0 +1,27 @@
+camera:
+  device_id: 0
+  width: 640
+  height: 480
+  fps: 30
+
+inference:
+  model_path: "models/movenet_thunder_fp16.xml"
+  device: "GPU"
+  precision: "FP16"
+
+processing:
+  smoothing:
+    min_cutoff: 1.0
+    beta: 0.007
+    d_cutoff: 1.0
+  prediction:
+    max_occluded_frames: 5
+  confidence_threshold: 0.3
+
+output:
+  osc:
+    enabled: true
+    ip: "127.0.0.1"
+    port: 9001  # SlimeVR input port
+  vrchat:
+    enabled: true

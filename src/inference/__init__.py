@@ -1,0 +1,1 @@
+"""OpenVINO inference module"""
